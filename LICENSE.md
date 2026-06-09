@@ -1,4 +1,4 @@
-# 
+# Free Norton 360 templates for Mac OS | Advanced Norton 360 templates for PC Windows. Featuring scheduled scans and wireguard protocol — optimized for maximum performance on every platform.
 
 
 
